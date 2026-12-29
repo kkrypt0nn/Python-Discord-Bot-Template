@@ -30,10 +30,10 @@ discord.py works and to make your own bot easily.
 
 If you plan to use this template to make your own template or bot, you **have to**:
 
-- Keep the credits, and a link to this repository in all the files that contains my code
+- Keep the credits, and a link to this repository in all the files that contain my code
 - Keep the same license for unchanged code
 
-See [the license file](https://github.com/kkrypt0nn/Python-Discord-Bot-Template/blob/master/LICENSE.md) for more
+See [the license file](https://github.com/kkrypt0nn/Python-Discord-Bot-Template/blob/main/LICENSE.md) for more
 information, I reserve the right to take down any repository that does not meet these requirements.
 
 ## Support
@@ -42,9 +42,9 @@ Before requesting support, you should know that this template requires you to ha
 Python and the library is made for **advanced users**. Do not use this template if you don't know the
 basics or some advanced topics such as OOP or async. [Here's](https://pythondiscord.com/pages/resources) a link for resources to learn python.
 
-If you need some help for something, do not hesitate to create an issue over [here](https://github.com/kkrypt0nn/Python-Discord-Bot-Template/issues), but don't forget the read the [frequently asked questions](https://github.com/kkrypt0nn/Python-Discord-Bot-Template/wiki/Frequently-Asked-Questions) before.
+If you need some help for something, do not hesitate to create an issue over [here](https://github.com/kkrypt0nn/Python-Discord-Bot-Template/issues), but don't forget to read the [frequently asked questions](https://github.com/kkrypt0nn/Python-Discord-Bot-Template/wiki/Frequently-Asked-Questions) before.
 
-All the updates of the template are available [here](UPDATES.md).
+All the updates of the template are available [here](https://github.com/kkrypt0nn/Python-Discord-Bot-Template/releases).
 
 ## Disclaimer
 
@@ -77,7 +77,7 @@ Alternatively you can do the following:
 - Invite your bot on servers using the following invite:
   https://discord.com/oauth2/authorize?&client_id=YOUR_APPLICATION_ID_HERE&scope=bot+applications.commands&permissions=PERMISSIONS (
   Replace `YOUR_APPLICATION_ID_HERE` with the application ID and replace `PERMISSIONS` with the required permissions
-  your bot needs that it can be get at the bottom of a this
+  your bot needs, which you can get at the bottom of this
   page https://discord.com/developers/applications/YOUR_APPLICATION_ID_HERE/bot)
 
 ## How to set up
